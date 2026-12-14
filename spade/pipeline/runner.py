@@ -323,7 +323,7 @@ def _run(
                 delivered_original=delivered_original,
             ),
             "outcome": outcome,
-            "output_name": output_name,
+            "output_name": f"original_{request.original_name}" if delivered_original else output_name,
             "artifacts": _artifacts(request, output_name, optimized_path, baseline_path, outcome),
         }
     )
